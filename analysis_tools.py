@@ -95,3 +95,27 @@ def rank_roles(model, text):
     scores = model.predict_proba([text])[0]
     order = scores.argsort()[::-1][:3]
     return [(str(model.classes_[i]), float(scores[i])) for i in order]
+
+
+def prediction_evidence(model, text, role, limit=5):
+    """Show observed terms that contribute positively to a role's model score.
+
+    These are model features, not proof of a user's ability or a causal explanation.
+    """
+    vectorizer = model.named_steps['tfidfvectorizer']
+    classifier = model.named_steps['logisticregression']
+    role_index = list(model.classes_).index(role)
+    vector = vectorizer.transform([mask_role_names(text)]).tocsr()
+    features = vectorizer.get_feature_names_out()
+    contributions = vector.data * classifier.coef_[role_index, vector.indices]
+    ranked = sorted(zip(contributions, vector.indices), reverse=True)
+    return [str(features[index]) for value, index in ranked if value > 0][:limit]
+
+
+def recognized_word_count(model, text):
+    """Count distinct in-vocabulary words, not n-grams or model confidence."""
+    vectorizer = model.named_steps['tfidfvectorizer']
+    analyzer = vectorizer.build_analyzer()
+    vocabulary = vectorizer.vocabulary_
+    return len({term for term in analyzer(mask_role_names(text))
+                if ' ' not in term and term in vocabulary})

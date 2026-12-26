@@ -2,7 +2,7 @@ from pathlib import Path
 import hashlib
 import joblib
 import streamlit as st
-from analysis_tools import extract_pdf, prepare_review_text, rank_roles
+from analysis_tools import extract_pdf, prepare_review_text, rank_roles, prediction_evidence, recognized_word_count
 from career_evidence import ROLE_CODES, SKILL_ALIASES, EvidenceIndex, find_skills, occupation_data, occupation_tech
 
 ROOT=Path(__file__).resolve().parent
@@ -71,14 +71,21 @@ if data:
         except ValueError as exc: st.warning(str(exc))
 
     report=st.session_state.get('report')
-    if report and report['file_id']==file_id:
-        if review!=report['text']:
-            st.warning("The text has changed since the last analysis. Select Analyze resume again to update the results.")
+    if report and report['file_id']==file_id and review!=report['text']:
+        st.warning("The text has changed since the last analysis. Select Analyze resume again to see updated results.")
+    if report and report['file_id']==file_id and review==report['text']:
         st.divider(); st.subheader("3. Career areas to explore")
-        st.caption("Relative scores across 13 categories only. They are not calibrated probabilities, a measure of ability, or a guarantee of suitability.")
+        st.caption("Ranked suggestions across 13 categories. They are not a measure of ability or a guarantee of suitability.")
+        word_count=recognized_word_count(model,report['text'])
+        if word_count < 10:
+            st.warning('This text contains few words recognized by the model. Add details about projects, tools and experience; these suggestions may be unreliable.')
         cols=st.columns(3)
-        for col,(role,score) in zip(cols,report['ranking']):
-            with col: st.metric(role,f"{score:.1%}")
+        for index,(col,(role,score)) in enumerate(zip(cols,report['ranking']),1):
+            with col:
+                st.metric(role, f'#{index}')
+                terms=prediction_evidence(model,report['text'],role)
+                st.caption('Terms influencing this suggestion: '+(', '.join(terms) if terms else 'No positive terms identified.'))
+        st.caption('These are matching model features, not proof of proficiency or a complete explanation.')
         found=find_skills(report['text'])
         st.subheader("4. Review your skills")
         st.caption("Matches are suggestions from a limited dictionary. Add skills the parser missed or remove incorrect matches.")

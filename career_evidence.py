@@ -51,7 +51,12 @@ def match_term(text,aliases):
     return any(re.search(r"(?<![\w+#])" + re.escape(a) + r"(?![\w+#])",text,flags=re.I) for a in aliases)
 
 def find_skills(text):
-    return sorted([name for name, aliases in EXTRACTION_ALIASES.items() if match_term(text, aliases)],key=str.lower)
+    found={name for name, aliases in EXTRACTION_ALIASES.items() if match_term(text, aliases)}
+    # C/C++ is an unambiguous common way of listing both languages. A lone
+    # lowercase "c" remains excluded because it occurs in ordinary text.
+    if re.search(r'(?<![\w+#])C\s*/\s*C\+\+(?![\w+#])', text):
+        found.add('C')
+    return sorted(found,key=str.lower)
 
 def read_csv(name):
     with (ONET/name).open(encoding='utf-8-sig',newline='') as f: return list(csv.DictReader(f))

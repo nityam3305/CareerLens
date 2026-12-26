@@ -20,7 +20,7 @@ Only load trusted `.joblib` files: they can execute code on loading. Do not comm
 ## What happens
 
 1. PyMuPDF extracts PDF text. The app attempts to select Skills, Experience and Projects sections, strips obvious contact patterns and known role names, and asks the user to review the result. Multi-column layouts can be misread; scanned PDFs need OCR and are unsupported.
-2. The 13-class classifier ranks career categories. Scores are relative model outputs, **not calibrated probabilities** or measures of aptitude. Out-of-scope resumes may still receive a ranking.
+2. The 13-class classifier ranks career categories and displays examples of input terms that contribute positively to each model score. The terms are not proof of proficiency or complete explanations. A warning flags text with fewer than 10 distinct model-recognized words; this is a heuristic, not a calibrated confidence threshold. Out-of-scope resumes may still receive a ranking. Editing the reviewed text hides old results until the user analyzes it again.
 3. A small, editable dictionary identifies technical skills. The app compares confirmed skills against selected O*NET 31.1 in-demand software examples for a roughly mapped occupation. "Not mentioned" does not mean absent or deficient; role requirements vary.
 4. Local `all-MiniLM-L6-v2` embeddings search 197 O*NET description, task and software-skill passages across eight mapped occupations. The app assembles an **extractive retrieval-augmented answer** and links each passage to O*NET. It does not use an LLM or generate free-form prose. The manually selected role-to-occupation mapping is approximate, and O*NET describes U.S. occupations.
 

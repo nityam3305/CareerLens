@@ -12,6 +12,8 @@ class EvidenceTests(unittest.TestCase):
         skills=find_skills("Python, JavaScript, C++, scikit-learn and PostgreSQL")
         self.assertIn("Python",skills); self.assertIn("C++",skills)
         self.assertNotIn("Java",skills); self.assertNotIn("C",skills)
+        self.assertIn("C", find_skills("Languages: C/C++, Python"))
+        self.assertNotIn("C", find_skills("Section c describes the project"))
     def test_gap_is_not_a_claim_of_incompetence(self):
         found={x['name']:x for x in occupation_tech('15-2051.00','Python')}
         self.assertTrue(found['Python']['mentioned'])
