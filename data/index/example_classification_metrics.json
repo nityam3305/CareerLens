@@ -1,0 +1,455 @@
+{
+  "dataset": "Manually authored fictional smoke examples, two per class; not representative or independently annotated",
+  "count": 26,
+  "accuracy": 0.9615384615384616,
+  "macro_f1": 0.958974358974359,
+  "top3_hit_rate": 1.0,
+  "labels": [
+    "Backend Developer",
+    "Cloud Engineer",
+    "DB Administrator",
+    "Data Analyst",
+    "Data Engineer",
+    "Data Scientist",
+    "DevOps Engineer",
+    "Frontend Developer",
+    "Full Stack Developer",
+    "Machine Learning Engineer",
+    "Networking Specialist",
+    "Security Specialist",
+    "System Administrator"
+  ],
+  "confusion_matrix": [
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "cases": [
+    {
+      "label": "Data Scientist",
+      "top1": "Data Scientist",
+      "top3": [
+        "Data Scientist",
+        "Machine Learning Engineer",
+        "Data Analyst"
+      ]
+    },
+    {
+      "label": "Data Scientist",
+      "top1": "Data Scientist",
+      "top3": [
+        "Data Scientist",
+        "Machine Learning Engineer",
+        "Data Analyst"
+      ]
+    },
+    {
+      "label": "Machine Learning Engineer",
+      "top1": "Machine Learning Engineer",
+      "top3": [
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "System Administrator"
+      ]
+    },
+    {
+      "label": "Machine Learning Engineer",
+      "top1": "Machine Learning Engineer",
+      "top3": [
+        "Machine Learning Engineer",
+        "Cloud Engineer",
+        "DevOps Engineer"
+      ]
+    },
+    {
+      "label": "Security Specialist",
+      "top1": "Security Specialist",
+      "top3": [
+        "Security Specialist",
+        "System Administrator",
+        "Data Analyst"
+      ]
+    },
+    {
+      "label": "Security Specialist",
+      "top1": "Security Specialist",
+      "top3": [
+        "Security Specialist",
+        "Machine Learning Engineer",
+        "System Administrator"
+      ]
+    },
+    {
+      "label": "Frontend Developer",
+      "top1": "Frontend Developer",
+      "top3": [
+        "Frontend Developer",
+        "Full Stack Developer",
+        "Security Specialist"
+      ]
+    },
+    {
+      "label": "Frontend Developer",
+      "top1": "Frontend Developer",
+      "top3": [
+        "Frontend Developer",
+        "Full Stack Developer",
+        "System Administrator"
+      ]
+    },
+    {
+      "label": "Backend Developer",
+      "top1": "Backend Developer",
+      "top3": [
+        "Backend Developer",
+        "Full Stack Developer",
+        "DB Administrator"
+      ]
+    },
+    {
+      "label": "Backend Developer",
+      "top1": "Backend Developer",
+      "top3": [
+        "Backend Developer",
+        "Full Stack Developer",
+        "System Administrator"
+      ]
+    },
+    {
+      "label": "Full Stack Developer",
+      "top1": "Full Stack Developer",
+      "top3": [
+        "Full Stack Developer",
+        "Backend Developer",
+        "Frontend Developer"
+      ]
+    },
+    {
+      "label": "Full Stack Developer",
+      "top1": "Full Stack Developer",
+      "top3": [
+        "Full Stack Developer",
+        "Machine Learning Engineer",
+        "Data Scientist"
+      ]
+    },
+    {
+      "label": "Data Analyst",
+      "top1": "Data Analyst",
+      "top3": [
+        "Data Analyst",
+        "Data Scientist",
+        "Machine Learning Engineer"
+      ]
+    },
+    {
+      "label": "Data Analyst",
+      "top1": "Data Analyst",
+      "top3": [
+        "Data Analyst",
+        "Data Scientist",
+        "Machine Learning Engineer"
+      ]
+    },
+    {
+      "label": "DevOps Engineer",
+      "top1": "DevOps Engineer",
+      "top3": [
+        "DevOps Engineer",
+        "Cloud Engineer",
+        "Full Stack Developer"
+      ]
+    },
+    {
+      "label": "DevOps Engineer",
+      "top1": "DevOps Engineer",
+      "top3": [
+        "DevOps Engineer",
+        "Cloud Engineer",
+        "Machine Learning Engineer"
+      ]
+    },
+    {
+      "label": "DB Administrator",
+      "top1": "DB Administrator",
+      "top3": [
+        "DB Administrator",
+        "Backend Developer",
+        "Data Analyst"
+      ]
+    },
+    {
+      "label": "DB Administrator",
+      "top1": "DB Administrator",
+      "top3": [
+        "DB Administrator",
+        "Backend Developer",
+        "Data Analyst"
+      ]
+    },
+    {
+      "label": "Networking Specialist",
+      "top1": "Networking Specialist",
+      "top3": [
+        "Networking Specialist",
+        "System Administrator",
+        "Security Specialist"
+      ]
+    },
+    {
+      "label": "Networking Specialist",
+      "top1": "Networking Specialist",
+      "top3": [
+        "Networking Specialist",
+        "System Administrator",
+        "Security Specialist"
+      ]
+    },
+    {
+      "label": "System Administrator",
+      "top1": "System Administrator",
+      "top3": [
+        "System Administrator",
+        "DevOps Engineer",
+        "Data Scientist"
+      ]
+    },
+    {
+      "label": "System Administrator",
+      "top1": "System Administrator",
+      "top3": [
+        "System Administrator",
+        "DevOps Engineer",
+        "Cloud Engineer"
+      ]
+    },
+    {
+      "label": "Cloud Engineer",
+      "top1": "Cloud Engineer",
+      "top3": [
+        "Cloud Engineer",
+        "Security Specialist",
+        "Networking Specialist"
+      ]
+    },
+    {
+      "label": "Cloud Engineer",
+      "top1": "Cloud Engineer",
+      "top3": [
+        "Cloud Engineer",
+        "Backend Developer",
+        "DevOps Engineer"
+      ]
+    },
+    {
+      "label": "Data Engineer",
+      "top1": "Data Engineer",
+      "top3": [
+        "Data Engineer",
+        "Data Scientist",
+        "Machine Learning Engineer"
+      ]
+    },
+    {
+      "label": "Data Engineer",
+      "top1": "Machine Learning Engineer",
+      "top3": [
+        "Machine Learning Engineer",
+        "Data Engineer",
+        "Data Analyst"
+      ]
+    }
+  ]
+}

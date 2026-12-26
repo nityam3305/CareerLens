@@ -1,0 +1,232 @@
+{
+  "queries": 16,
+  "occupation_hit_at_5": 1.0,
+  "occupation_mrr_at_5": 0.9375,
+  "method": "Manually authored in-project questions; relevance is occupation-code match, not passage-level relevance. No independent annotations.",
+  "results": [
+    {
+      "query": "What work involves analyzing data and building predictive statistical models?",
+      "expected": [
+        "15-2051.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-2051.00",
+        "15-2051.00",
+        "15-2051.00",
+        "15-2051.00",
+        "15-2051.00"
+      ]
+    },
+    {
+      "query": "Which occupation communicates insights from large datasets and creates visualizations?",
+      "expected": [
+        "15-2051.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-2051.00",
+        "15-2051.00",
+        "15-2051.00",
+        "15-2051.00",
+        "15-2051.00"
+      ]
+    },
+    {
+      "query": "Who designs and implements software applications and reviews code?",
+      "expected": [
+        "15-1252.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1252.00",
+        "15-1252.00",
+        "15-1252.00",
+        "15-1252.00",
+        "15-1254.00"
+      ]
+    },
+    {
+      "query": "What kind of job builds and tests computer applications?",
+      "expected": [
+        "15-1252.00"
+      ],
+      "rank": 2,
+      "returned_codes": [
+        "15-1254.00",
+        "15-1252.00",
+        "15-1252.00",
+        "15-1254.00",
+        "15-1252.00"
+      ]
+    },
+    {
+      "query": "Who investigates cyber attacks and protects systems from security breaches?",
+      "expected": [
+        "15-1212.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1212.00",
+        "15-1212.00",
+        "15-1212.00",
+        "15-1241.00",
+        "15-1212.00"
+      ]
+    },
+    {
+      "query": "What role monitors vulnerabilities and safeguards computer networks?",
+      "expected": [
+        "15-1212.00"
+      ],
+      "rank": 2,
+      "returned_codes": [
+        "15-1244.00",
+        "15-1212.00",
+        "15-1241.00",
+        "15-1244.00",
+        "15-1244.00"
+      ]
+    },
+    {
+      "query": "Who creates websites and writes code for web pages?",
+      "expected": [
+        "15-1254.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1254.00",
+        "15-1254.00",
+        "15-1254.00",
+        "15-1254.00",
+        "15-1254.00"
+      ]
+    },
+    {
+      "query": "What occupation maintains a website and tests its functionality?",
+      "expected": [
+        "15-1254.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1254.00",
+        "15-1254.00",
+        "15-1254.00",
+        "15-1254.00",
+        "15-1254.00"
+      ]
+    },
+    {
+      "query": "Who performs database backup recovery and controls user permissions?",
+      "expected": [
+        "15-1242.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1242.00",
+        "15-1242.00",
+        "15-1242.00",
+        "15-1242.00",
+        "15-1244.00"
+      ]
+    },
+    {
+      "query": "What role manages databases and ensures data availability?",
+      "expected": [
+        "15-1242.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1242.00",
+        "15-1242.00",
+        "15-1242.00",
+        "15-1242.00",
+        "15-1242.00"
+      ]
+    },
+    {
+      "query": "Who designs communication networks and plans network infrastructure?",
+      "expected": [
+        "15-1241.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1241.00",
+        "15-1241.00",
+        "15-1241.00",
+        "15-1241.00",
+        "15-1241.00"
+      ]
+    },
+    {
+      "query": "What occupation designs enterprise network architecture?",
+      "expected": [
+        "15-1241.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1241.00",
+        "15-1241.00",
+        "15-1241.00",
+        "15-1241.00",
+        "15-1241.00"
+      ]
+    },
+    {
+      "query": "Who configures and maintains servers and network operating systems?",
+      "expected": [
+        "15-1244.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1244.00",
+        "15-1244.00",
+        "15-1244.00",
+        "15-1244.00",
+        "15-1244.00"
+      ]
+    },
+    {
+      "query": "Who administers computer systems and performs server maintenance?",
+      "expected": [
+        "15-1244.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1244.00",
+        "15-1244.00",
+        "15-1244.00",
+        "15-1244.00",
+        "15-1244.00"
+      ]
+    },
+    {
+      "query": "Who designs database architecture and develops data standards?",
+      "expected": [
+        "15-1243.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1243.00",
+        "15-1243.00",
+        "15-1243.00",
+        "15-1243.00",
+        "15-1243.00"
+      ]
+    },
+    {
+      "query": "What role designs and models database systems for an organization?",
+      "expected": [
+        "15-1243.00"
+      ],
+      "rank": 1,
+      "returned_codes": [
+        "15-1243.00",
+        "15-1243.00",
+        "15-1243.00",
+        "15-1243.00",
+        "15-1243.00"
+      ]
+    }
+  ]
+}

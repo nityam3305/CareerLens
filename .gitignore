@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+!data/demo_resume.pdf
+.streamlit/secrets.toml
+.env
