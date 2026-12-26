@@ -58,6 +58,19 @@ def prepare_review_text(text):
         if heading in STOP_HEADINGS:
             active = False
             continue
+        # A common resume layout places the section content after a colon.
+        # Only recognize explicitly named headings so ordinary prose does not
+        # accidentally turn extraction on or off.
+        prefix, separator, content = line.partition(":")
+        inline_heading = re.sub(r"\s+", " ", prefix.lower().strip())
+        if separator and inline_heading in HEADINGS:
+            active = True
+            if content.strip():
+                lines.append(content.strip())
+            continue
+        if separator and inline_heading in STOP_HEADINGS:
+            active = False
+            continue
         if active and line:
             lines.append(line)
     result = "\n".join(lines)

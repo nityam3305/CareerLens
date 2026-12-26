@@ -19,6 +19,14 @@ class TestResumeAnalysis(unittest.TestCase):
     def test_unknown_layout_does_not_expose_whole_resume(self):
         self.assertEqual(prepare_review_text("Jane Example\nPython"), "")
 
+    def test_inline_sections_include_skills_and_exclude_education(self):
+        text = "Jane Example\nSkills: Python, SQL\nProjects: Forecasting model\nEducation: B.Tech\nPrivate details"
+        result = prepare_review_text(text)
+        self.assertIn("Python, SQL", result)
+        self.assertIn("Forecasting model", result)
+        self.assertNotIn("B.Tech", result)
+        self.assertNotIn("Private details", result)
+
     def test_empty_input_rejected(self):
         with self.assertRaises(ValueError):
             rank_roles(None, "  ")
