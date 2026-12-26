@@ -144,4 +144,4 @@ with st.expander('About the model and evaluation'):
     st.write('Retrieval evaluation: 16 developer-authored questions, occupation Hit@5 16/16 and MRR@5 0.938. This checks occupation-code matches, not whether each returned passage fully answers the question.')
 st.caption('Includes adapted information from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration, used under CC BY 4.0. O*NET® is a trademark of USDOL/ETA. The role mapping, selection and presentation are CareerLens modifications; USDOL/ETA has not endorsed them.')
 st.markdown('[O*NET Database](https://www.onetcenter.org/database.html) · [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/)')
-st.caption('Resume text stays in this local app session and is not intentionally saved. Close the session when finished.')
+st.caption('Resume text stays in this app session on the server and is not intentionally saved. Close the session when finished.')
